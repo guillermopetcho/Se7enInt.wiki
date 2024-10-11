@@ -1,8 +1,8 @@
 Filtrar publicaciones por:
 
 1. [Categoria](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts#3-vista-listar_posts_por_categoria).
-2. Antigüedad (asc y desc).
-3. Orden alfabético (asc y desc).
+2. [Antigüedad](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts#5-vista-fechas) (asc y desc).
+3. [Orden alfabético](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts#4-vista-listar_posts_alfabeticamente) (asc y desc).
 
 
 ### 1. **Vista `listar_posts`**
