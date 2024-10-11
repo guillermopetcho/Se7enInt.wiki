@@ -23,11 +23,19 @@ Instructores:
 ## Inicio o Portada: 
 Donde se mostraran una selección de las publicaciones mas recientes o destacadas. Proporciona una visión general del contenido del blog y per-
 mite a los visitantes explorar fácilmente las ultimas actualizaciones.
-## Categorías: 
-donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
-## Acerca de: en esta sección se proporciona información sobre le blog y su propósito. Puede incluir una breve descripción del
-equipo detrás del blog.
 
+## Categorías: 
+Donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
+
+## Acerca de: 
+En esta sección se proporciona información sobre le blog y su propósito. Puede incluir una breve descripción del equipo detrás del blog.
+
+## Contacto: ofrece a los visitantes una forma de ponerse en contacto con el equipo que administra el blog, ya sea a través de un
+formulario de contacto, dirección de correo electrónico o incluso a enlaces a las redes sociales del grupo.
+
+## IMPORTANTE: las secciones anteriormente propuestas son las consideradas como requisito mínimo, se pueden agregar mas secciones si así el equipo de desarrolladores lo desea.
+
+***
 
 
 
