@@ -24,15 +24,22 @@ Instructores:
 Donde se mostraran una selección de las publicaciones mas recientes o destacadas. Proporciona una visión general del contenido del blog y per-
 mite a los visitantes explorar fácilmente las ultimas actualizaciones.
 
-## Categorías: 
-Donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
-
 ## Acerca de: 
 En esta sección se proporciona información sobre le blog y su propósito. Puede incluir una breve descripción del equipo detrás del blog.
+
+[Funciones de navegacion (Inicio, Contacto, Acerca de)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-flujo-de-usuario)
 
 ## Contacto: 
 Ofrece a los visitantes una forma de ponerse en contacto con el equipo que administra el blog, ya sea a través de un
 formulario de contacto, dirección de correo electrónico o incluso a enlaces a las redes sociales del grupo.
+
+[Funcion de 'Contacto' con Administradores](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-de-contacto-con-administrador)
+
+## Categorías: 
+Donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
+
+
+
 
 ## IMPORTANTE: 
 Las secciones anteriormente propuestas son las consideradas como requisito mínimo, se pueden agregar mas secciones si así el equipo de desarrolladores lo desea.
@@ -44,12 +51,17 @@ Las secciones anteriormente propuestas son las consideradas como requisito míni
 * Crear, Leer, Editar y Eliminar artículos.
 * Crear, Leer, Editar y Eliminar comentarios.
 
-## Filtrar publicaciones por:
+[Funciones de Publicacion y Edicion de Articulos (posts)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
+
+
+
+## Filtrar publicaciones por: 
 * Categoría.
 * Antigüedad (asc y desc).
 * Orden alfabético (asc y desc).
 * Registrarse, loguearse y desloguearse.
 
+[Implementacion de views](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
 
 ***
 
@@ -59,26 +71,16 @@ Las secciones anteriormente propuestas son las consideradas como requisito míni
 [configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
 
 
-1. ## El perfil Visitante
+## El perfil Visitante
 
 * Navegar por la web.
 * Filtrar los diferentes posteos.
 * Leer artículos.
 * Registrarse y loguearse en la web.
 
-### Perfil de visitante:
 
 
-
-
-
-
-
-
-
-***
-
-El perfil Miembro o Usuario registrado:
+## El perfil Miembro o Usuario registrado:
 
 * Navegar por al web.
 * Comentar los distintos artículos.
@@ -86,7 +88,7 @@ El perfil Miembro o Usuario registrado:
 * Desloguearse.
 
 
-El perfil Colaborador:
+## El perfil Colaborador:
 
 * Cargar, Editar y Eliminar artículos, fotos asociadas a los mismos y comentarios de los demás usuarios.
 * Categorizar los distintos artículos.
