@@ -1,5 +1,25 @@
 Las librerías y módulos que importas en este código son fundamentales para el funcionamiento de las vistas y formularios en un proyecto Django. A continuación, te explico detalladamente cada una de ellas y su propósito:
 
+```python
+from django.shortcuts import render, redirect, get_object_or_404
+from django.contrib.auth.decorators import login_required, user_passes_test
+from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.models import User, Group
+from django.contrib.auth import login
+from django.contrib import messages
+from django.core.paginator import Paginator
+from django.utils import timezone
+from django.http import HttpResponseForbidden, Http404  # Combina en una sola línea
+from .models import Post, Comentario, Categoria, MensajeContacto, Profile
+from .forms import crearusuario, ProfileForm, PostForm, ComentarioForm
+from django.db.models import Count
+
+```
+
+
+
+
+
 ### 1. `from django.shortcuts import render, redirect, get_object_or_404`
    - **`render(request, template_name, context)`**: Esta función renderiza una plantilla HTML y la devuelve como una respuesta HTTP. Combina el contenido dinámico (usualmente almacenado en un diccionario `context`) con la plantilla.
      - Ejemplo: `render(request, 'inicio.html', {'posts': posts})`.
