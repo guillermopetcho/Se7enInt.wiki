@@ -109,6 +109,9 @@ Si ninguna de las opciones anteriores es verdadera (else), renderizas los últim
 Título, imagen (si está disponible), un resumen del contenido, fecha de publicación y el autor.
 Cada post tiene un enlace a su vista de detalle.
 
+{% empty %}
+
+Si el bucle for no encuentra ningún post en la lista ultimosposts, el bloque {% empty %} muestra un mensaje que indica que no hay posts disponibles.
 
 
 
