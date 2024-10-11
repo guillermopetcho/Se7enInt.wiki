@@ -1,4 +1,6 @@
-#Citas de codigo usado:
+# Signup
+##Librerias utilizadas:
+## Regristrar un usuario necesita las implementaciones de models y forms:
 
 
 
