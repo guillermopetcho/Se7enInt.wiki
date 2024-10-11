@@ -1,4 +1,5 @@
-# Lista de implementaciones: 
+# Informatorio Proyecto Final ‐ Implementaciones
+## Lista de implementaciones: 
 
 Primero es necesario seguir los pasos de configuracion de DJANGO
 Segundo es necesario tener los requeriments.txt instalado como se aclaro anteriormente
