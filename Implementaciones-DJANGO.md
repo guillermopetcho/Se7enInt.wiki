@@ -1,5 +1,17 @@
 # Lista de implementaciones: 
 
+Primero es necesario seguir los pasos de configuracion de DJANGO
+Segundo es necesario tener los requeriments.txt instalado como se aclaro anteriormente
+Tercero se agradece seguirme, comentar o darle fav al proyecto.
+
+Documentacion utilizada para implementar:
+
+* [Global-Mentoring--Certified-python](https://github.com/guillermopetcho/Global-Mentoring--Certified-python)
+* Chatgpt
+* [Informatorio - Repositorio](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/tree/Etapa-2)
+* [Proyecto python Informatorio](https://github.com/guillermopetcho/grupo7)
+
+
 -------------- Implementaciones
 
 El perfil Colaborador:
