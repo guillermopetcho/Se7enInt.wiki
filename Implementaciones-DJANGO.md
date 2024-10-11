@@ -17,6 +17,11 @@ Instructores:
 [@natalibogarin](https://github.com/natalibogarin)
 
 
+# Implementaciones 
+
+## Necesariamente se tiene que contar con el proyecto base configurado:
+[configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
+
 
 ***
 
@@ -60,12 +65,6 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 
 ***
-
-# Implementaciones 
-
-## Necesariamente se tiene que contar con el proyecto base configurado:
-[configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
-
 
 ## El perfil Visitante
 
