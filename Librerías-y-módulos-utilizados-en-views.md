@@ -13,6 +13,7 @@ from django.http import HttpResponseForbidden, Http404  # Combina en una sola l√
 from .models import Post, Comentario, Categoria, MensajeContacto, Profile
 from .forms import crearusuario, ProfileForm, PostForm, ComentarioForm
 from django.db.models import Count
+from django.contrib import admin
 
 ```
 
