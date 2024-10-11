@@ -78,6 +78,8 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 [Implementacion - Login Usuario](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Login)
 
+[Implementacion - Comentarios (crear y editar)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
+
 Al registrarse, el usuario cuenta con los siguientes privilegios:
 
 * Navegar por al web.
