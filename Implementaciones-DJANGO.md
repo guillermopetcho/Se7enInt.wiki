@@ -11,6 +11,10 @@ Documentacion utilizada para implementar:
 * [Informatorio - Repositorio](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/tree/Etapa-2)
 * [Proyecto python Informatorio](https://github.com/guillermopetcho/grupo7)
 
+Ayudantes:
+
+[@PabloAlonso](https://github.com/codewithpablo)
+
 
 -------------- Implementaciones
 
