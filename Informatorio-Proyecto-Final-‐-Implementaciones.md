@@ -79,7 +79,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 [Implementacion - Logout](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Logout)
 
-[Implementacion - Comentarios (crear y editar)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
+[Implementacion - Comentarios (crear, edita y eliminar)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
 
 
 
