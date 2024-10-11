@@ -35,7 +35,7 @@ En esta sección se proporciona información sobre le blog y su propósito. Pued
 
 [Funciones de navegacion (Inicio, Contacto, Acerca de)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-flujo-de-usuario)
 
-[Funcion de Crear - Editar los posts](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
+[Funcion de Crear - Editar el Post](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
 
 [Funcion de Mostrar Post](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Mostrar-posts)
 
