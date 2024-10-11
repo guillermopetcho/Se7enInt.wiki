@@ -112,3 +112,8 @@ Función de Crear y Editar permite categorizar el posts
 Aparte se agrego implementaciones:
 
 * Pagina de Perfil de usuario
+
+
+## Implementaciones en archivos de la app 'myblog'
+
+[urls.py](https://github.com/guillermopetcho/Se7enInt/wiki/URLSPATTERNS)
