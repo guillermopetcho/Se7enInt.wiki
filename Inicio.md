@@ -83,7 +83,9 @@ El bloque content es una región de la página donde puedes colocar contenido es
 
 ## Lógica de renderizado de posts:
 
+```python3
 {% if posts %}
+```
 
 * Aquí estás verificando si la variable posts tiene contenido. Si posts no está vacío, se renderiza una lista de los posts.
 
