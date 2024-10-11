@@ -1,5 +1,5 @@
 # Signup
-##Librerias utilizadas:
+## Librerias utilizadas: [Librerías y módulos utilizados en views](https://github.com/guillermopetcho/Se7enInt/wiki/Librer%C3%ADas-y-m%C3%B3dulos-utilizados-en-views)
 ## Regristrar un usuario necesita las implementaciones de models y forms:
 
 
