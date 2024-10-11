@@ -109,24 +109,3 @@ return render(request, 'registration/login.html', {'form': form})
 4. Si no son válidas, se muestra un mensaje de error.
 5. Si el método no es `POST`, se muestra el formulario vacío para que el usuario pueda ingresar sus datos.
 
-### Plantilla de inicio de sesión (`login.html`)
-
-```html
-<h2>Iniciar Sesión</h2>
-<form method="post">
-    {% csrf_token %}
-    {{ form.as_p }}
-    
-    <button type="submit">Ingresar</button>
-</form>
-
-{% if messages %}
-    {% for message in messages %}
-        <div class="alert">{{ message }}</div>
-    {% endfor %}
-{% endif %}
-```
-
-- El código HTML incluye un formulario que se envía por el método POST. Se utiliza `csrf_token` para prevenir ataques CSRF.
-- También se manejan mensajes, mostrando tanto los de éxito como los de error al usuario.
-
