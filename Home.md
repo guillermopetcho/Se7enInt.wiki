@@ -5,6 +5,8 @@ Primero es necesario seguir los pasos de configuracion de DJANGO
 Segundo es necesario tener los requeriments.txt instalado como se aclaro anteriormente
 Tercero se agradece seguirme, comentar o darle fav al proyecto.
 
+code : [Se7enInt](https://github.com/guillermopetcho/Se7enInt)
+
 Documentacion utilizada para implementar:
 
 * [Global-Mentoring--Certified-python](https://github.com/guillermopetcho/Global-Mentoring--Certified-python)
