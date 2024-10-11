@@ -46,7 +46,7 @@ formulario de contacto, dirección de correo electrónico o incluso a enlaces a 
 ### Categorías y Filtrado de Posts: 
 Donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
 
-## Filtrar publicaciones por: 
+### Filtrar publicaciones por: 
 * Categoría.
 * Antigüedad (asc y desc).
 * Orden alfabético (asc y desc).
@@ -58,7 +58,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 ***
 
-## Deben contar con las siguientes funciones:
+### Deben contar con las siguientes funciones:
 
 * Crear, Leer, Editar y Eliminar artículos.
 * Crear, Leer, Editar y Eliminar comentarios.
@@ -69,7 +69,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 ***
 
-## El perfil Visitante
+### El perfil Visitante
 
 * Navegar por la web.
 * Filtrar los diferentes posteos.
@@ -78,7 +78,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 
 
-## El perfil Miembro o Usuario registrado:
+### El perfil Miembro o Usuario registrado:
 
 * Navegar por al web.
 * Comentar los distintos artículos.
@@ -86,7 +86,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 * Desloguearse.
 
 
-## El perfil Colaborador:
+### El perfil Colaborador:
 
 * Cargar, Editar y Eliminar artículos, fotos asociadas a los mismos y comentarios de los demás usuarios.
 * Categorizar los distintos artículos.
