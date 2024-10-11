@@ -35,14 +35,18 @@ formulario de contacto, dirección de correo electrónico o incluso a enlaces a 
 
 [Funcion de 'Contacto' con Administradores](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-de-contacto-con-administrador)
 
-## Categorías: 
+## Categorías y Filtrado de Posts: 
 Donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
 
+## Filtrar publicaciones por: 
+* Categoría.
+* Antigüedad (asc y desc).
+* Orden alfabético (asc y desc).
+* Registrarse, loguearse y desloguearse.
 
 
+[Filtrado de Posts](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts)
 
-## IMPORTANTE: 
-Las secciones anteriormente propuestas son las consideradas como requisito mínimo, se pueden agregar mas secciones si así el equipo de desarrolladores lo desea.
 
 ***
 
@@ -54,14 +58,6 @@ Las secciones anteriormente propuestas son las consideradas como requisito míni
 [Funciones de Publicacion y Edicion de Articulos (posts)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
 
 
-
-## Filtrar publicaciones por: 
-* Categoría.
-* Antigüedad (asc y desc).
-* Orden alfabético (asc y desc).
-* Registrarse, loguearse y desloguearse.
-
-[Implementacion de views](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
 
 ***
 
