@@ -147,7 +147,7 @@ Aparte se agrego implementaciones:
 
 [Template - Crear-y-Editar-Post](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Crear-y-Editar-Post)
 
-[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+[Template - Perfil_usuario](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Perfil_usuario)
 
 [Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
 
