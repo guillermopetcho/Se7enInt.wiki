@@ -76,6 +76,8 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 [Implementacion - Registrar Usuario](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Registrar-usuarios)
 
+[Implementacion - Login Usuario](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Login)
+
 Al registrarse, el usuario cuenta con los siguientes privilegios:
 
 * Navegar por al web.
@@ -84,13 +86,15 @@ Al registrarse, el usuario cuenta con los siguientes privilegios:
 * Desloguearse.
 
 
-
 ### El perfil Colaborador:
 
 * Cargar, Editar y Eliminar artículos, fotos asociadas a los mismos y comentarios de los demás usuarios.
 * Categorizar los distintos artículos.
 
 ![Screenshot from 2024-10-11 15-43-41](https://github.com/user-attachments/assets/11785e65-f0c7-43f0-a1d7-21fe8e3d64f4)
+
+
+
 
 
 ***
