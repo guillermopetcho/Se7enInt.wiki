@@ -1,4 +1,9 @@
-Te explicaré detalladamente cada función de este código, que corresponde a vistas en Django que manejan distintas funcionalidades para listar posts, categorías y manejar los detalles de los comentarios en los posts.
+Filtrar publicaciones por:
+
+1. Categoría.
+2. Antigüedad (asc y desc).
+3. Orden alfabético (asc y desc).
+
 
 ### 1. **Vista `listar_posts`**
 ```python
