@@ -19,6 +19,27 @@ Instructores:
 
 
 ***
+
+## Inicio o Portada: 
+Donde se mostraran una selección de las publicaciones mas recientes o destacadas. Proporciona una visión general del contenido del blog y per-
+mite a los visitantes explorar fácilmente las ultimas actualizaciones.
+## Categorías: 
+donde se dividirá el contenido del blog en categorías temáticas claras y organizadas.
+## Acerca de: en esta sección se proporciona información sobre le blog y su propósito. Puede incluir una breve descripción del
+equipo detrás del blog.
+
+
+
+
+
+
+
+
+
+
+
+***
+
 # Implementaciones
 
 El perfil Visitante
