@@ -1,6 +1,6 @@
 Filtrar publicaciones por:
 
-1. Categoría.
+1. [Categoria](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts#3-vista-listar_posts_por_categoria).
 2. Antigüedad (asc y desc).
 3. Orden alfabético (asc y desc).
 
