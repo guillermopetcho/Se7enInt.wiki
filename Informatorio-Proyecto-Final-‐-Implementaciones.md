@@ -116,4 +116,4 @@ Aparte se agrego implementaciones:
 
 ## Implementaciones en archivos de la app 'myblog'
 
-[urls.py](https://github.com/guillermopetcho/Se7enInt/wiki/URLSPATTERNS)
+[Definición correcta de rutas - urls.py](https://github.com/guillermopetcho/Se7enInt/wiki/URLSPATTERNS)
