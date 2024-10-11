@@ -17,7 +17,7 @@ from .models import Profile, Comentario, Post
 
 ### Clases de Formularios
 
-#### 1. `PostForm`
+#### 1. `PostForm` vincula a Post
 ```python
 class PostForm(forms.ModelForm):
     class Meta:
@@ -35,7 +35,7 @@ class PostForm(forms.ModelForm):
     - `categorias`: Categorías a las que pertenece la publicación.
     - `fecha_publicacion`: Fecha de publicación.
 
-#### 2. `crearusuario`
+#### 2. `crearusuario` vincula a usuarios en DJANGO
 ```python
 class crearusuario(UserCreationForm):
     first_name = forms.CharField(max_length=30, required=True, help_text='Requerido')
@@ -66,7 +66,7 @@ class crearusuario(UserCreationForm):
   - **`if commit:`**: Si `commit` es `True`, se guarda el usuario en la base de datos.
   - **`return user`**: Devuelve el usuario creado.
 
-#### 3. `ProfileForm`
+#### 3. `ProfileForm` vincula a Profile en el models que almacena datos de usuarios
 ```python
 class ProfileForm(forms.ModelForm):
     photo = forms.ImageField(required=False, help_text='Opcional')  # Campo para la foto
@@ -81,7 +81,7 @@ class ProfileForm(forms.ModelForm):
   - **`model = Profile`**: Vincula este formulario al modelo `Profile`.
   - **`fields = ('photo',)`**: Especifica que solo el campo de foto debe incluirse en el formulario.
 
-#### 4. `ComentarioForm`
+#### 4. `ComentarioForm` vincula los comentarios guardados
 ```python
 class ComentarioForm(forms.ModelForm):
     class Meta:
