@@ -21,7 +21,7 @@ Instructores:
 # Implementaciones 
 
 ## Necesariamente se tiene que contar con el proyecto base configurado:
-[configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
+[Configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
 
 
 ***
