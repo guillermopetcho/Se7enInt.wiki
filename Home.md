@@ -125,4 +125,24 @@ Aparte se agrego implementaciones:
 
 [Forms - Post,-Usuario,-Perfil,-Comentario](https://github.com/guillermopetcho/Se7enInt/wiki/Forms-%E2%80%90-Post,-Usuario,-Perfil,-Comentario)
 
+## Templates
 
+[Template - Base](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Base.html)
+
+[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Inicio)
+
+[Template - Acerca_de](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Acerca_de.html)
+
+[Template - Contacto](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Contacto)
+
+[Template - Detalles-del-Post](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+
+[Template - Signup,-Login,-Logout](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Signup,-Login,-Logout)
+
+[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+
+[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+
+[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+
+[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
