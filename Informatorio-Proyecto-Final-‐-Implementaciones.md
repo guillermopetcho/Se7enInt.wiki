@@ -116,4 +116,11 @@ Aparte se agrego implementaciones:
 
 ## Implementaciones en archivos de la app 'myblog'
 
+[Librerías y módulos utilizados en views](https://github.com/guillermopetcho/Se7enInt/wiki/Librer%C3%ADas-y-m%C3%B3dulos-utilizados-en-views)
+
 [Definición correcta de rutas - urls.py](https://github.com/guillermopetcho/Se7enInt/wiki/URLSPATTERNS)
+
+[Models ‐ Categoria,Post,Comentario,MensajeContacto,Profile](https://github.com/guillermopetcho/Se7enInt/wiki/Models-%E2%80%90-Categoria,Post,Comentario,MensajeContacto,Profile)
+
+[Forms - Post,-Usuario,-Perfil,-Comentario](https://github.com/guillermopetcho/Se7enInt/wiki/Forms-%E2%80%90-Post,-Usuario,-Perfil,-Comentario)
+
