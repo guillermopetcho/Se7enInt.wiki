@@ -186,4 +186,4 @@ def post_detalle(request, post_id):
   - Si se está editando un comentario, el formulario se completa con los datos del comentario seleccionado.
   - Si es un nuevo comentario, se guarda en el post correspondiente.
   
-El contexto incluye el post, los comentarios, el formulario de comentarios, y los estados del usuario (`colaborador
+El contexto incluye el post, los comentarios, el formulario de comentarios, y los estados del usuario (colaborador, administrador y si está autenticado).
