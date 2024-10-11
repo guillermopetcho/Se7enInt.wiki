@@ -39,13 +39,16 @@ Las secciones anteriormente propuestas son las consideradas como requisito míni
 
 ***
 
+## Deben contar con las siguientes funciones:
 
+* Crear, Leer, Editar y Eliminar artículos.
+* Crear, Leer, Editar y Eliminar comentarios.
 
-
-
-
-
-
+## Filtrar publicaciones por:
+* Categoría.
+* Antigüedad (asc y desc).
+* Orden alfabético (asc y desc).
+* Registrarse, loguearse y desloguearse.
 
 
 ***
