@@ -55,19 +55,10 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 
 [Filtrado de Posts](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts)
 
-
 ***
 
-### Deben contar con las siguientes funciones:
+## Escala de privilegios
 
-* Crear, Leer, Editar y Eliminar artículos.
-* Crear, Leer, Editar y Eliminar comentarios.
-
-[Funciones de Publicacion y Edicion de Articulos (posts)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
-
-
-
-***
 
 ### El perfil Visitante
 
@@ -75,7 +66,6 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 * Filtrar los diferentes posteos.
 * Leer artículos.
 * Registrarse y loguearse en la web.
-
 
 
 ### El perfil Miembro o Usuario registrado:
@@ -92,6 +82,12 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 * Categorizar los distintos artículos.
 
 
+
+
+
+
+
+***
 Aparte se agrego implementaciones:
 
 * Pagina de Perfil de usuario
