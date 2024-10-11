@@ -130,3 +130,21 @@ urlpatterns = [
 30. **`path('comentario/<int:comentario_id>/eliminar/', eliminar_comentario, name='eliminar_comentario')`**: Define una ruta para eliminar un comentario específico.
 
 31. **`path('eliminar_comentario/<int:comentario_id>/', views.eliminar_comentario, name='eliminar_comentario')`**: Esta línea es redundante, ya que realiza la misma función que la anterior. Deberías
+
+ eliminar una de las dos.
+
+### Rutas Estáticas en Modo Debug
+
+```python
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+```
+
+32. **`if settings.DEBUG:`**: Verifica si el proyecto está en modo de depuración (DEBUG). Esto es útil durante el desarrollo.
+
+33. **`urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)`**: Si está en modo de depuración, añade las configuraciones para servir archivos estáticos desde `MEDIA_URL` y el directorio especificado en `MEDIA_ROOT`.
+
+### Resumen
+Este código configura las rutas URL de tu aplicación Django, permitiendo a los usuarios navegar a diferentes vistas como el panel de administración, las páginas de inicio, los posts, las categorías y la autenticación. 
+
+Recuerda eliminar las rutas duplicadas para evitar conflictos y confusión en tu aplicación.
