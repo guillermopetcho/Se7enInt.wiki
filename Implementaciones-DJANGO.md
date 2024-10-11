@@ -53,14 +53,30 @@ Las secciones anteriormente propuestas son las consideradas como requisito míni
 
 ***
 
-# Implementaciones
+# Implementaciones 
 
-El perfil Visitante
+## Necesariamente se tiene que contar con el proyecto base configurado:
+[configuracion necesaria antes de comenzar](https://github.com/guillermopetcho/Campus-Informatorio-Chaco/wiki/Implementaciones-DJANGO)
+
+
+1. ## El perfil Visitante
 
 * Navegar por la web.
 * Filtrar los diferentes posteos.
 * Leer artículos.
 * Registrarse y loguearse en la web.
+
+### Perfil de visitante:
+
+
+
+
+
+
+
+
+
+***
 
 El perfil Miembro o Usuario registrado:
 
