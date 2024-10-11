@@ -37,6 +37,7 @@ En esta sección se proporciona información sobre le blog y su propósito. Pued
 
 [Funcion de Mostrar Post](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Mostrar-posts)
 
+[Funcion de Crear - Editar los posts](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-'Crear'-y-'Editar'-posts)
 ### Contacto: 
 Ofrece a los visitantes una forma de ponerse en contacto con el equipo que administra el blog, ya sea a través de un
 formulario de contacto, dirección de correo electrónico o incluso a enlaces a las redes sociales del grupo.
