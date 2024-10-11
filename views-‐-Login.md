@@ -109,8 +109,7 @@ return render(request, 'registration/login.html', {'form': form})
 4. Si no son válidas, se muestra un mensaje de error.
 5. Si el método no es `POST`, se muestra el formulario vacío para que el usuario pueda ingresar sus datos.
 
-### Ejemplo de plantilla de inicio de sesión (`login.html`)
-Un ejemplo básico de cómo podría verse la plantilla `login.html`:
+### Plantilla de inicio de sesión (`login.html`)
 
 ```html
 <h2>Iniciar Sesión</h2>
