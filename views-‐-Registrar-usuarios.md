@@ -2,7 +2,9 @@
 ## Librerias utilizadas: [Librerías y módulos utilizados en views](https://github.com/guillermopetcho/Se7enInt/wiki/Librer%C3%ADas-y-m%C3%B3dulos-utilizados-en-views)
 ## Regristrar un usuario necesita las implementaciones de models y forms:
 
+* [Forms ‐ Post, Usuario, Perfil, Comentario](https://github.com/guillermopetcho/Se7enInt/wiki/Forms-%E2%80%90-Post,-Usuario,-Perfil,-Comentario)
 
+* [Models ‐ Categoria,Post,Comentario,MensajeContacto,Profile](https://github.com/guillermopetcho/Se7enInt/wiki/Models-%E2%80%90-Categoria,Post,Comentario,MensajeContacto,Profile)
 
 ### Descripción General de la Función `signup`
 
