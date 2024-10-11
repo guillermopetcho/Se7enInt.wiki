@@ -149,6 +149,5 @@ Aparte se agrego implementaciones:
 
 [Template - Perfil_usuario](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Perfil_usuario)
 
-[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+[Template - Filtrado_Categorias](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Filtrado_categorias)
 
-[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
