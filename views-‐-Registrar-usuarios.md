@@ -6,6 +6,37 @@
 
 * [Models ‐ Categoria,Post,Comentario,MensajeContacto,Profile](https://github.com/guillermopetcho/Se7enInt/wiki/Models-%E2%80%90-Categoria,Post,Comentario,MensajeContacto,Profile)
 
+```python
+def signup(request):
+    if request.method == 'POST':
+        user_form = crearusuario(request.POST)
+        profile_form = ProfileForm(request.POST, request.FILES)  # Asegúrate de manejar archivos (imágenes)
+        
+        if user_form.is_valid() and profile_form.is_valid():
+            user = user_form.save()
+            # Verifica si ya existe un perfil para el usuario
+            profile, created = Profile.objects.get_or_create(user=user)
+            
+            if created:  # Solo guarda si el perfil fue creado y no existía antes
+                profile.photo = profile_form.cleaned_data['photo']  # Asigna la imagen si fue subida
+                profile.save()  # Guarda el perfil con la foto
+            
+            messages.success(request, 'Usuario creado con éxito.')
+            login(request, user)  # Inicia sesión automáticamente después del registro
+            return redirect('inicio')
+    else:
+        user_form = crearusuario()
+        profile_form = ProfileForm()
+
+    return render(request, 'registration/signup.html', {
+        'user_form': user_form,
+        'profile_form': profile_form,
+    })
+
+```
+
+
+
 ### Descripción General de la Función `signup`
 
 La función `signup` tiene como objetivo permitir que los usuarios se registren en el sistema, creando un nuevo usuario y un perfil asociado. Se manejan tanto los formularios del usuario como del perfil. A continuación, te explico cada parte del código.
