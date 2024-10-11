@@ -71,14 +71,16 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 * Leer artículos.
 * Registrarse y loguearse en la web.
 
-
-### El perfil Miembro o Usuario registrado:
-
 [Implementacion - Registrar Usuario](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Registrar-usuarios)
 
 [Implementacion - Login Usuario](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Login)
 
+### El perfil Miembro o Usuario registrado:
+
+
 [Implementacion - Comentarios (crear y editar)](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funcion-'Crear'-y-'Editar'-comentarios)
+
+
 
 Al registrarse, el usuario cuenta con los siguientes privilegios:
 
