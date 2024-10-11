@@ -139,7 +139,7 @@ Aparte se agrego implementaciones:
 
 [Template - Signup,-Login,-Logout](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Signup,-Login,-Logout)
 
-[Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
+[Template - Crear-y-Editar-Post](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Crear-y-Editar-Post)
 
 [Template - Inicio](https://github.com/guillermopetcho/Se7enInt/wiki/Templates-%E2%80%90-Detalles-del-Post)
 
