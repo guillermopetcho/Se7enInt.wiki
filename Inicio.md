@@ -67,13 +67,10 @@
 
 # Templates como base para las demas plantillas:
 
-{% extends 'base.html' %}
-
 La línea {% extends 'base.html' %} indica que esta plantilla hereda de una plantilla base, llamada base.html. Esto significa que esta plantilla reutilizará todo el contenido de base.html y solo sobrescribirá ciertas partes (o bloques) definidos en esa plantilla base. Es útil para mantener un diseño coherente en todas las páginas de tu aplicación.
 
 Por ejemplo, en base.html podrías tener una estructura común (como la barra de navegación, el pie de página, etc.) y usar extends para solo modificar el contenido específico de cada página.
 
-{% block content %} ... {% endblock %}
 
 ```python3
 <body>
@@ -85,11 +82,14 @@ Por ejemplo, en base.html podrías tener una estructura común (como la barra de
 El bloque content es una región de la página donde puedes colocar contenido específico. Al definir {% block content %} en la plantilla actual, estás diciendo que lo que coloques entre {% block content %} y {% endblock %} reemplazará lo que está definido en ese bloque en base.html. Es decir, todo el contenido de la sección que has definido (como la lista de posts) se mostrará en esa región de la página.
 
 ## Lógica de renderizado de posts:
+
 {% if posts %}
 
 * Aquí estás verificando si la variable posts tiene contenido. Si posts no está vacío, se renderiza una lista de los posts.
 
+```python3
 {% for post in posts %}
+```
 
 * Este bucle itera sobre cada objeto post en la lista posts y renderiza un fragmento de HTML para cada uno. Esto incluye:
 *Mostrar el título de cada post en un enlace que apunta a la vista de detalles del post (mediante la función url de Django que genera la URL correspondiente).
@@ -109,7 +109,10 @@ Si ninguna de las opciones anteriores es verdadera (else), renderizas los últim
 Título, imagen (si está disponible), un resumen del contenido, fecha de publicación y el autor.
 Cada post tiene un enlace a su vista de detalle.
 
+```python3
 {% empty %}
+```
+
 
 Si el bucle for no encuentra ningún post en la lista ultimosposts, el bloque {% empty %} muestra un mensaje que indica que no hay posts disponibles.
 
