@@ -53,7 +53,7 @@ Donde se dividirá el contenido del blog en categorías temáticas claras y orga
 * Registrarse, loguearse y desloguearse.
 
 
-[Filtrado de Posts](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts)
+[Filtrado - Categoria, Antigüedad, Orden alfabético](https://github.com/guillermopetcho/Se7enInt/wiki/views-%E2%80%90-Funciones-de-filtrado-de-posts)
 
 ***
 
