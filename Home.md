@@ -1,4 +1,9 @@
 # Informatorio Proyecto Final ‐ Implementaciones
+
+![Screencast from 10-18-2024 08_52_00 PM](https://github.com/user-attachments/assets/0636d38b-7fae-411a-b142-8ea9457c307d)
+
+
+
 ## Lista de implementaciones: 
 
 Primero es necesario seguir los pasos de configuracion de DJANGO
